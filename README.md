@@ -1,1 +1,1 @@
-# pointer-and-array
+This is my c++ pointer practice program.
